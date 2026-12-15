@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b33">
+<title>English Expressions — Focus Challenge</title>
+<style>
+:root{color-scheme:light;--navy:#101b33;--navy2:#24365e;--paper:#f4f6fb;--card:#fff;--ink:#18243b;--muted:#69758b;--line:#e3e8f1;--accent:#5b6df6;--accent-light:#eef0ff;--good:#168454;--good-bg:#eaf8f1;--bad:#c33b4b;--bad-bg:#fff0f1;--shadow:0 22px 60px rgba(16,27,51,.11)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:30px 16px;display:grid;place-items:center;background:radial-gradient(circle at 12% 8%,#e7eaff 0,transparent 27%),radial-gradient(circle at 90% 90%,#e5f4f0 0,transparent 25%),var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.app{width:min(100%,790px)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy);margin:0 0 18px 4px}.brand-mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:850;letter-spacing:-.04em;box-shadow:0 8px 18px rgba(16,27,51,.18)}.brand small{display:block;margin-top:2px;color:var(--muted);font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:800}.brand strong{font-size:15px;letter-spacing:-.02em}
+.panel{background:var(--card);border:1px solid rgba(226,232,242,.9);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}.hero{background:linear-gradient(125deg,var(--navy),var(--navy2));padding:30px 34px 28px;color:#fff;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(255,255,255,.11);border-radius:50%;right:-55px;top:-125px;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}.eyebrow{color:#b9c5ff;font-size:11px;letter-spacing:.16em;font-weight:850;text-transform:uppercase;margin:0 0 10px;position:relative;z-index:1}h1{margin:0;font-size:clamp(27px,5vw,37px);line-height:1.1;letter-spacing:-.045em;position:relative;z-index:1}.subtitle{color:#d4dcf0;margin:11px 0 0;font-size:14px;line-height:1.6;max-width:590px;position:relative;z-index:1}.content{padding:27px 34px 34px}.setup-row{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:22px}.field label{display:block;color:#56637a;font-size:12px;font-weight:800;margin-bottom:8px}select{appearance:none;min-width:220px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:11px 38px 11px 13px;font:inherit;font-size:14px;font-weight:700;outline:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2369758b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}select:focus-visible,button:focus-visible{outline:3px solid rgba(91,109,246,.26);outline-offset:2px}.stats{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end}.stat{background:#f5f7fc;border:1px solid #edf0f6;color:#66738a;border-radius:10px;padding:8px 11px;font-size:12px;white-space:nowrap}.stat b{color:var(--navy);font-variant-numeric:tabular-nums}.progress-wrap{margin-bottom:26px}.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;font-weight:700;margin-bottom:9px}.progress-track{height:7px;background:#edf0f6;border-radius:99px;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#6878ff,#8792ff);border-radius:99px;transition:width .3s ease}.question-label{color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:850;margin-bottom:10px}.prompt{font-size:clamp(18px,3.4vw,23px);line-height:1.55;font-weight:700;letter-spacing:-.025em;margin:0 0 20px}.prompt .blank{color:var(--accent);white-space:nowrap;letter-spacing:.02em}.options{display:grid;grid-template-columns:1fr 1fr;gap:11px}.option{width:100%;text-align:left;cursor:pointer;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);min-height:65px;padding:13px 14px;display:flex;align-items:center;gap:12px;font:inherit;font-size:14px;line-height:1.4;font-weight:700;transition:border-color .16s,background .16s,transform .16s,box-shadow .16s}.option:hover:not(:disabled){border-color:#aab3ff;background:#fafaff;transform:translateY(-1px);box-shadow:0 7px 18px rgba(49,62,117,.07)}.option:disabled{cursor:default}.letter{flex:0 0 27px;height:27px;width:27px;border-radius:8px;display:grid;place-items:center;background:#f0f2f8;color:#68748b;font-size:12px;font-weight:850}.option.correct{border-color:#8bd3ae;background:var(--good-bg);color:#126c45}.option.correct .letter{background:#cceedd;color:#126c45}.option.wrong{border-color:#f0a9b0;background:var(--bad-bg);color:#a92e3e}.option.wrong .letter{background:#ffdade;color:#a92e3e}.option.muted{opacity:.55}.feedback{display:none;margin-top:18px;padding:15px 17px;border-radius:13px;font-size:14px;line-height:1.6}.feedback.show{display:block;animation:pop .2s ease-out}.feedback.good{background:var(--good-bg);color:#126c45}.feedback.bad{background:var(--bad-bg);color:#9e2e3c}.feedback strong{font-weight:850}.answer-term{display:block;font-size:16px;font-weight:850;margin:3px 0}.why{display:block;margin-top:4px}.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:21px}.hint{font-size:12px;color:#8490a4}.btn{border:0;border-radius:12px;padding:13px 19px;font:inherit;font-weight:800;cursor:pointer;transition:transform .15s,filter .15s}.btn:hover{filter:brightness(1.04);transform:translateY(-1px)}.btn-primary{color:#fff;background:var(--accent);box-shadow:0 8px 16px rgba(91,109,246,.22)}.btn-secondary{color:#42506a;background:#eef1f7}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.result{display:none;text-align:center;padding:14px 0 0}.result.show{display:block}.result-icon{width:72px;height:72px;display:grid;place-items:center;border-radius:22px;margin:0 auto 16px;background:var(--accent-light);font-size:31px}.result h2{font-size:29px;letter-spacing:-.04em;margin:0 0 8px}.result p{color:var(--muted);margin:0;line-height:1.6}.score-ring{font-size:39px;color:var(--navy);font-weight:900;letter-spacing:-.05em;margin:18px 0 4px;font-variant-numeric:tabular-nums}.review{margin:25px 0 0;text-align:left;border-top:1px solid var(--line);padding-top:20px}.review h3{font-size:14px;margin:0 0 12px}.review-item{background:#f8f9fc;border:1px solid #edf0f5;border-radius:11px;padding:11px 13px;margin:8px 0;font-size:13px;line-height:1.55}.review-item strong{display:block;color:var(--navy);margin-bottom:3px}.result-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:23px}.footer{text-align:center;color:#8b96a9;font-size:11px;margin-top:16px}.pill{display:inline-block;border-radius:999px;background:#eef0ff;color:#4f5fe0;font-size:11px;font-weight:850;padding:5px 9px;margin-bottom:13px}
+@keyframes pop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}@media(max-width:620px){body{padding:16px 10px;align-items:start}.hero{padding:25px 22px 23px}.content{padding:22px 19px 25px}.setup-row{align-items:stretch;flex-direction:column;gap:13px}select{width:100%}.stats{justify-content:flex-start}.options{grid-template-columns:1fr;gap:9px}.option{min-height:56px}.actions{align-items:flex-start;flex-direction:column}.actions .btn{width:100%}.hint{order:2}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main class="app">
+  <div class="brand"><div class="brand-mark">EN</div><div><strong>English practice</strong><small>Vocabulary trainer</small></div></div>
+  <section class="panel">
+    <header class="hero">
+      <p class="eyebrow">Definition challenge · Upper-intermediate practice</p>
+      <h1>English Expressions — Focus Challenge</h1>
+      <p class="subtitle">Match each expression with its most accurate meaning. The definitions are carefully worded, and some answer choices are close in meaning. Your answer is checked immediately.</p>
+    </header>
+    <div class="content">
+      <div id="quizView">
+        <div class="setup-row">
+          <div class="field"><label for="questionCount">NUMBER OF QUESTIONS</label><select id="questionCount"><option value="15">15 random questions</option><option value="30" selected>30 random questions</option><option value="50">50 random questions</option><option value="all">All focus expressions</option></select></div>
+          <div class="stats"><div class="stat">Correct: <b id="score">0</b></div><div class="stat">Remaining: <b id="remaining">30</b></div><div class="stat">Total: <b id="total">30</b></div></div>
+        </div>
+        <div class="progress-wrap"><div class="progress-meta"><span id="progressText">Question 1 of 30</span><span id="progressPercent">0%</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div></div>
+        <div class="pill">Choose the correct meaning</div>
+        <div class="question-label" id="questionLabel">Question 1</div>
+        <p class="prompt" id="prompt"></p>
+        <div class="options" id="options"></div>
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+        <div class="actions"><span class="hint" id="hint">Select one definition to see the correct meaning.</span><button class="btn btn-primary" id="nextBtn" disabled>Next question →</button></div>
+      </div>
+      <div class="result" id="resultView">
+        <div class="result-icon">🏁</div><h2>Quiz completed!</h2><p id="resultMessage"></p><div class="score-ring" id="finalScore">0 / 0</div><p id="finalPercent"></p>
+        <div class="review" id="review"></div>
+        <div class="result-actions"><button class="btn btn-secondary" id="retryMissedBtn" style="display:none">Review missed questions</button><button class="btn btn-primary" id="retryBtn">Try another round →</button></div>
+      </div>
+    </div>
+  </section>
+  <div class="footer">Expressions and definition choices are shuffled every time you start a round.</div>
+</main>
+<script>
+// Each item is a contextual question. Distractors are selected from a related group,
+// so the learner must pay attention to the situation rather than memorize definitions.
+// Each question shows an expression; the four answer choices are definitions.
+const questions = [
+  {
+    "t": "for heaven's sake",
+    "g": "emotion",
+    "meaning": "An exclamation used to express strong frustration, impatience, or surprise."
+  },
+  {
+    "t": "like pulling teeth",
+    "g": "effort",
+    "meaning": "Something extremely difficult to get done, especially when cooperation or information is hard to obtain."
+  },
+  {
+    "t": "pitch in",
+    "g": "effort",
+    "meaning": "To contribute help or join other people in completing a task."
+  },
+  {
+    "t": "run around",
+    "g": "effort",
+    "meaning": "To move from place to place in a busy or hurried way."
+  },
+  {
+    "t": "all the rage",
+    "g": "popular",
+    "meaning": "Currently very fashionable, popular, or widely admired."
+  },
+  {
+    "t": "feel free",
+    "g": "social",
+    "meaning": "A polite way to give someone permission or encourage them to do something without hesitation."
+  },
+  {
+    "t": "pick up",
+    "g": "learning",
+    "meaning": "To acquire or learn a skill or habit, often informally or through experience."
+  },
+  {
+    "t": "too many cooks spoil the broth",
+    "g": "work",
+    "meaning": "When too many people try to control or contribute to one task, the result can become worse."
+  },
+  {
+    "t": "tricks of the trade",
+    "g": "work",
+    "meaning": "Practical tips, techniques, or shortcuts learned through experience in a particular job."
+  },
+  {
+    "t": "work one's tail off",
+    "g": "effort",
+    "meaning": "To work extremely hard and put a great deal of effort into something."
+  },
+  {
+    "t": "crank out",
+    "g": "effort",
+    "meaning": "To produce something quickly and, often, in large quantities."
+  },
+  {
+    "t": "Give me a break",
+    "g": "emotion",
+    "meaning": "An expression of disbelief or irritation; it suggests that something sounds ridiculous or hard to believe."
+  },
+  {
+    "t": "be nuts about",
+    "g": "interests",
+    "meaning": "To like something or someone very much; to be extremely enthusiastic about it."
+  },
+  {
+    "t": "have a one-track mind",
+    "g": "interests",
+    "meaning": "To focus almost entirely on one subject, idea, or goal."
+  },
+  {
+    "t": "plug away (at something)",
+    "g": "effort",
+    "meaning": "To keep working steadily at something, especially when it is difficult or repetitive."
+  },
+  {
+    "t": "have a big head",
+    "g": "interests",
+    "meaning": "To become arrogant or excessively proud of one's achievements."
+  },
+  {
+    "t": "a widely held belief",
+    "g": "belief",
+    "meaning": "A belief or opinion that is widely accepted by many people, whether or not it is always correct."
+  },
+  {
+    "t": "do the trick",
+    "g": "solutions",
+    "meaning": "To be sufficient to solve a problem or produce the desired result."
+  },
+  {
+    "t": "a load off one's mind",
+    "g": "emotion",
+    "meaning": "A feeling of relief after a worry or responsibility has been removed."
+  },
+  {
+    "t": "nervous wreck",
+    "g": "emotion",
+    "meaning": "A person who is extremely anxious, tense, or worried."
+  },
+  {
+    "t": "pull an all-nighter",
+    "g": "effort",
+    "meaning": "To stay awake for the entire night, usually to study or finish work."
+  },
+  {
+    "t": "rule of thumb",
+    "g": "belief",
+    "meaning": "A practical guideline based on experience rather than a strict or exact rule."
+  },
+  {
+    "t": "turn off",
+    "g": "interests",
+    "meaning": "To cause someone to lose interest or feel dislike or repulsion."
+  },
+  {
+    "t": "get the hang of (something)",
+    "g": "learning",
+    "meaning": "To become familiar with how to do something through practice."
+  },
+  {
+    "t": "keep posted",
+    "g": "communication",
+    "meaning": "To keep someone informed by providing new information or updates."
+  },
+  {
+    "t": "round up",
+    "g": "social",
+    "meaning": "To gather or bring a group of people together."
+  },
+  {
+    "t": "your guess is as good as mine",
+    "g": "communication",
+    "meaning": "A way to say that you do not know the answer any better than the other person."
+  },
+  {
+    "t": "burn the midnight oil",
+    "g": "effort",
+    "meaning": "To work or study late into the night."
+  },
+  {
+    "t": "chitchat",
+    "g": "social",
+    "meaning": "Light, informal conversation; it can also refer to casual gossip."
+  },
+  {
+    "t": "rest assured",
+    "g": "communication",
+    "meaning": "A phrase used to reassure someone that they can feel confident about something."
+  },
+  {
+    "t": "be sitting pretty",
+    "g": "money",
+    "meaning": "To be in a favorable, comfortable, or advantageous position."
+  },
+  {
+    "t": "take off",
+    "g": "popular",
+    "meaning": "To become successful, popular, or grow rapidly."
+  },
+  {
+    "t": "tall order",
+    "g": "work",
+    "meaning": "A difficult or demanding task that may be hard to accomplish."
+  },
+  {
+    "t": "big shot",
+    "g": "popular",
+    "meaning": "An important, influential, or powerful person."
+  },
+  {
+    "t": "fool around",
+    "g": "effort",
+    "meaning": "To waste time or behave playfully when one should be doing something more serious."
+  },
+  {
+    "t": "get the show on the road",
+    "g": "effort",
+    "meaning": "To begin an activity or get a project moving after preparation or discussion."
+  },
+  {
+    "t": "lighten up",
+    "g": "emotion",
+    "meaning": "To relax and stop taking a situation so seriously."
+  },
+  {
+    "t": "stay up",
+    "g": "effort",
+    "meaning": "To remain awake instead of going to bed."
+  },
+  {
+    "t": "by a hair",
+    "g": "success",
+    "meaning": "By a very small margin; only just."
+  },
+  {
+    "t": "fair and square",
+    "g": "success",
+    "meaning": "Honestly and according to the rules, without cheating or unfair advantage."
+  },
+  {
+    "t": "make a fool of oneself",
+    "g": "emotion",
+    "meaning": "To behave in a way that makes oneself look foolish or causes embarrassment."
+  },
+  {
+    "t": "mess up",
+    "g": "solutions",
+    "meaning": "To make a mistake or cause something to go wrong."
+  },
+  {
+    "t": "put the blame on (someone)",
+    "g": "communication",
+    "meaning": "To say or imply that another person is responsible for a problem or mistake."
+  },
+  {
+    "t": "set the record straight",
+    "g": "communication",
+    "meaning": "To correct inaccurate information and make the facts clear."
+  },
+  {
+    "t": "blow things out of proportion",
+    "g": "emotion",
+    "meaning": "To exaggerate the seriousness or importance of a situation."
+  },
+  {
+    "t": "find out",
+    "g": "communication",
+    "meaning": "To discover information or learn something that was not previously known."
+  },
+  {
+    "t": "get a handle on (something)",
+    "g": "solutions",
+    "meaning": "To understand a situation well enough to manage or control it."
+  },
+  {
+    "t": "get one's act together",
+    "g": "effort",
+    "meaning": "To become organized, responsible, and more effective."
+  },
+  {
+    "t": "knock oneself out",
+    "g": "effort",
+    "meaning": "To make an unusually great effort, sometimes more effort than is necessary."
+  },
+  {
+    "t": "one's heart goes out to (someone)",
+    "g": "emotion",
+    "meaning": "To feel deep sympathy for someone who is experiencing hardship."
+  },
+  {
+    "t": "rant and rave",
+    "g": "emotion",
+    "meaning": "To speak or complain in an uncontrolled, angry, and emphatic way."
+  },
+  {
+    "t": "sweep (something) under the rug",
+    "g": "communication",
+    "meaning": "To hide or ignore an unpleasant problem instead of dealing with it."
+  },
+  {
+    "t": "taken aback",
+    "g": "emotion",
+    "meaning": "Surprised or shocked, often because something unexpected or unpleasant happened."
+  },
+  {
+    "t": "throw the book at someone",
+    "g": "serious",
+    "meaning": "To punish someone as severely as possible under the rules or law."
+  },
+  {
+    "t": "all over",
+    "g": "social",
+    "meaning": "In many places throughout an area or surface."
+  },
+  {
+    "t": "come to an agreement",
+    "g": "communication",
+    "meaning": "To reach a decision or understanding that all sides accept."
+  },
+  {
+    "t": "make one's day",
+    "g": "emotion",
+    "meaning": "To make someone feel very happy or pleased."
+  },
+  {
+    "t": "nuts and bolts",
+    "g": "work",
+    "meaning": "The practical details or basic working parts of a plan, system, or activity."
+  },
+  {
+    "t": "on a shoestring",
+    "g": "money",
+    "meaning": "With a very small amount of money or a tight budget."
+  },
+  {
+    "t": "track record",
+    "g": "popular",
+    "meaning": "A person's or organization's history of performance, results, or achievements."
+  },
+  {
+    "t": "work out",
+    "g": "solutions",
+    "meaning": "To solve a problem or reach a successful arrangement."
+  },
+  {
+    "t": "better off",
+    "g": "money",
+    "meaning": "In a more favorable or advantageous situation."
+  },
+  {
+    "t": "buy out",
+    "g": "money",
+    "meaning": "To purchase someone's ownership or share in a business."
+  },
+  {
+    "t": "no laughing matter",
+    "g": "serious",
+    "meaning": "A serious issue that should not be treated as a joke or taken lightly."
+  },
+  {
+    "t": "nothing to do with (someone or something)",
+    "g": "communication",
+    "meaning": "To have no connection, involvement, or relationship with a person or matter."
+  },
+  {
+    "t": "rolling in dough",
+    "g": "money",
+    "meaning": "To have a great deal of money; to be very wealthy."
+  },
+  {
+    "t": "strike it rich",
+    "g": "money",
+    "meaning": "To become wealthy or achieve major financial success, often unexpectedly."
+  },
+  {
+    "t": "that's the way the cookie crumbles",
+    "g": "acceptance",
+    "meaning": "A casual way to accept an unfortunate result that cannot be changed."
+  },
+  {
+    "t": "burn someone up",
+    "g": "emotion",
+    "meaning": "To make someone very angry or irritated."
+  },
+  {
+    "t": "get plastered",
+    "g": "serious",
+    "meaning": "To become very drunk."
+  },
+  {
+    "t": "get rid of",
+    "g": "solutions",
+    "meaning": "To dispose of something unwanted or remove it from a place or situation."
+  },
+  {
+    "t": "get (something) straight",
+    "g": "communication",
+    "meaning": "To understand or clarify something accurately."
+  },
+  {
+    "t": "hold a grudge against (someone)",
+    "g": "acceptance",
+    "meaning": "To remain resentful or angry with someone because of something that happened in the past."
+  },
+  {
+    "t": "let (someone) go",
+    "g": "work",
+    "meaning": "To dismiss or terminate someone's employment."
+  },
+  {
+    "t": "level with (someone)",
+    "g": "communication",
+    "meaning": "To speak honestly and openly with someone, even when the truth may be uncomfortable."
+  },
+  {
+    "t": "lose one's head",
+    "g": "emotion",
+    "meaning": "To panic or lose self-control instead of thinking clearly."
+  },
+  {
+    "t": "no hard feelings",
+    "g": "acceptance",
+    "meaning": "A phrase used to say there should be no resentment or anger after a disagreement or decision."
+  },
+  {
+    "t": "no use crying over spilt milk",
+    "g": "acceptance",
+    "meaning": "There is no point regretting something that has already happened and cannot be changed."
+  },
+  {
+    "t": "stop by",
+    "g": "social",
+    "meaning": "To visit briefly or make a short, informal visit."
+  },
+  {
+    "t": "three sheets to the wind",
+    "g": "serious",
+    "meaning": "A humorous informal expression meaning very drunk."
+  },
+  {
+    "t": "well off",
+    "g": "money",
+    "meaning": "Financially comfortable or prosperous."
+  },
+  {
+    "t": "all along",
+    "g": "acceptance",
+    "meaning": "From the beginning or during the entire period, even though people did not realize it."
+  },
+  {
+    "t": "all better",
+    "g": "solutions",
+    "meaning": "Completely recovered or no longer feeling unwell."
+  },
+  {
+    "t": "buy (some) time",
+    "g": "solutions",
+    "meaning": "To gain extra time before making a decision or completing something."
+  },
+  {
+    "t": "cut it out",
+    "g": "emotion",
+    "meaning": "An informal, direct way to tell someone to stop doing something annoying."
+  },
+  {
+    "t": "freak out",
+    "g": "emotion",
+    "meaning": "To react with sudden panic, fear, or extreme excitement."
+  },
+  {
+    "t": "be in charge of",
+    "g": "work",
+    "meaning": "To have responsibility or authority over a person, task, or activity."
+  },
+  {
+    "t": "be sick and tired of",
+    "g": "emotion",
+    "meaning": "To be completely fed up with something because it has happened too often."
+  },
+  {
+    "t": "big deal",
+    "g": "emotion",
+    "meaning": "In this context, it refers to something important; often used in the negative to say something is not very important."
+  },
+  {
+    "t": "break into",
+    "g": "popular",
+    "meaning": "To enter or establish oneself in a profession, industry, or field."
+  },
+  {
+    "t": "cream of the crop",
+    "g": "popular",
+    "meaning": "The best people or things in a particular group."
+  },
+  {
+    "t": "foot the bill",
+    "g": "money",
+    "meaning": "To pay the cost of something, especially when the amount is substantial."
+  },
+  {
+    "t": "be out of it",
+    "g": "interests",
+    "meaning": "To be unaware of or unfamiliar with what is currently happening or what others know."
+  },
+  {
+    "t": "spending money",
+    "g": "money",
+    "meaning": "Money set aside for everyday personal expenses or things one chooses to buy."
+  },
+  {
+    "t": "wine and dine",
+    "g": "social",
+    "meaning": "To entertain someone with a good meal and other enjoyable activities, often to build a business relationship."
+  },
+  {
+    "t": "be on a winning streak",
+    "g": "success",
+    "meaning": "To experience a sequence of consecutive successes or victories."
+  },
+  {
+    "t": "wrap up",
+    "g": "work",
+    "meaning": "To finish or bring an activity, meeting, or piece of work to a close."
+  }
+];
+
+// Related groups keep the definitions challenging and reasonably close in meaning.
+const groups = {
+ emotion:["for heaven's sake","Give me a break","a load off one's mind","nervous wreck","turn off","lighten up","make a fool of oneself","blow things out of proportion","rant and rave","taken aback","burn someone up","lose one's head","no laughing matter","cut it out","freak out","sick and tired of","big deal","one's heart goes out to (someone)"],
+ effort:["like pulling teeth","pitch in","run around","work one's tail off","crank out","plug away (at something)","pull an all-nighter","burn the midnight oil","fool around","get the show on the road","stay up","get one's act together","knock oneself out","get the hang of (something)","do the trick","tall order","wrap up","tricks of the trade","too many cooks spoil the broth"],
+ popular:["all the rage","take off","big shot","track record","break into","cream of the crop","be on a winning streak","strike it rich","conventional wisdom","tall order","buy out","be sitting pretty"],
+ social:["feel free","round up","chitchat","stop by","wine and dine","come to an agreement","keep posted","make one's day","all over","pitch in","level with (someone)","set the record straight","put the blame on (someone)"],
+ learning:["pick up","get the hang of (something)","be out of it","plug away (at something)","tricks of the trade","rule of thumb","conventional wisdom"],
+ work:["too many cooks spoil the broth","tricks of the trade","tall order","nuts and bolts","get the show on the road","in charge of","let (someone) go","wrap up","crank out","work one's tail off","pitch in","fool around","get one's act together","track record"],
+ interests:["nuts about","have a one-track mind","have a big head","turn off","out of it","lighten up","fool around","be sick and tired of"],
+ belief:["conventional wisdom","rule of thumb","too many cooks spoil the broth","that's the way the cookie crumbles","no use crying over spilt milk","all along"],
+ solutions:["do the trick","get a handle on (something)","work out","get rid of","mess up","buy (some) time","all better","find out","get (something) straight"],
+ communication:["keep posted","your guess is as good as mine","set the record straight","put the blame on (someone)","find out","get a handle on (something)","get (something) straight","level with (someone)","come to an agreement","nothing to do with (someone or something)","rest assured","sweep (something) under the rug","hold a grudge against (someone)"],
+ money:["sitting pretty","rolling in dough","well off","better off","on a shoestring","buy out","foot the bill","spending money","strike it rich","big shot"],
+ acceptance:["that's the way the cookie crumbles","no use crying over spilt milk","no hard feelings","hold a grudge against (someone)","all along","by a hair","fair and square","taken aback","all better"],
+ serious:["no laughing matter","throw the book at someone","get plastered","three sheets to the wind","freak out","be sick and tired of","sweep (something) under the rug"],
+ success:["by a hair","fair and square","on a winning streak","cream of the crop","track record","take off","strike it rich","be sitting pretty" ]
+};;
+
+const $ = id => document.getElementById(id);
+let quizQuestions=[],currentIndex=0,score=0,answered=false,missed=[];
+function shuffle(items){const copy=[...items];for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}return copy;}
+function escapeHTML(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const questionByTerm = new Map(questions.map(item=>[item.t,item]));
+function buildOptions(question){
+ const related=(groups[question.g]||[])
+   .map(term=>questionByTerm.get(term))
+   .filter(item=>item && item.t!==question.t);
+ const unique=[];
+ for(const item of shuffle(related)){if(!unique.some(x=>x.t===item.t))unique.push(item);}
+ const distractors=unique.slice(0,3);
+ if(distractors.length<3){
+   for(const item of shuffle(questions)){
+     if(item.t!==question.t&&!distractors.some(x=>x.t===item.t))distractors.push(item);
+     if(distractors.length===3)break;
+   }
+ }
+ return shuffle([question,...distractors]);
+}
+function startQuiz(pool=questions){
+ const amount=$('questionCount').value;
+ const isReview=pool!==questions;
+ const selected=isReview?shuffle(pool):shuffle(pool).slice(0,amount==='all'?pool.length:Number(amount));
+ quizQuestions=shuffle(selected);currentIndex=0;score=0;missed=[];answered=false;
+ $('score').textContent='0';$('total').textContent=String(quizQuestions.length);$('remaining').textContent=String(quizQuestions.length);
+ $('quizView').style.display='block';$('resultView').classList.remove('show');$('retryMissedBtn').style.display='none';
+ renderQuestion();
+}
+function renderQuestion(){
+ answered=false;const question=quizQuestions[currentIndex];const options=buildOptions(question);
+ $('questionLabel').textContent=`Question ${currentIndex+1}`;
+ $('prompt').textContent=`What does “${question.t}” mean?`;
+ $('options').innerHTML='';$('feedback').className='feedback';$('feedback').innerHTML='';
+ $('hint').textContent='Choose the most accurate definition. Some meanings are deliberately similar.';
+ $('nextBtn').disabled=true;$('nextBtn').textContent=currentIndex===quizQuestions.length-1?'See results →':'Next question →';
+ options.forEach((option,index)=>{
+   const button=document.createElement('button');button.type='button';button.className='option';
+   button.dataset.term=option.t;
+   button.innerHTML=`<span class="letter">${String.fromCharCode(65+index)}</span><span></span>`;
+   button.lastElementChild.textContent=option.meaning;
+   button.addEventListener('click',()=>checkAnswer(option,question,button));
+   $('options').appendChild(button);
+ });
+ updateProgress();
+}
+function checkAnswer(chosen,question,chosenButton){
+ if(answered)return;answered=true;const correct=chosen.t===question.t;
+ const buttons=[...$('options').querySelectorAll('button')];
+ buttons.forEach(button=>{
+   button.disabled=true;
+   const isCorrect=button.dataset.term===question.t;
+   if(isCorrect)button.classList.add('correct');
+   else if(button===chosenButton&&!correct)button.classList.add('wrong');
+   else button.classList.add('muted');
+ });
+ if(correct){
+   score++;$('score').textContent=String(score);$('feedback').className='feedback show good';
+   $('feedback').innerHTML=`<strong>✓ Correct!</strong><span class="answer-term">${escapeHTML(question.t)}</span><span class="why">${escapeHTML(question.meaning)}</span>`;
+ }else{
+   missed.push(question);$('feedback').className='feedback show bad';
+   $('feedback').innerHTML=`<strong>✕ Not quite. The correct meaning is:</strong><span class="answer-term">${escapeHTML(question.t)}</span><span class="why">${escapeHTML(question.meaning)}</span>`;
+ }
+ $('hint').textContent=correct?'Well done. Make sure you can recognize the meaning without relying on a sentence.':'Read the definition carefully and try to remember the expression it belongs to.';
+ $('nextBtn').disabled=false;updateProgress();
+}
+function updateProgress(){const total=quizQuestions.length;const done=answered?currentIndex+1:currentIndex;const pct=Math.round(done/total*100);$('progressText').textContent=`Question ${Math.min(currentIndex+1,total)} of ${total}`;$('progressPercent').textContent=`${pct}%`;$('progressFill').style.width=`${pct}%`;$('remaining').textContent=String(total-done);}
+function nextQuestion(){if(!answered)return;if(currentIndex<quizQuestions.length-1){currentIndex++;renderQuestion();}else showResults();}
+function showResults(){
+ $('quizView').style.display='none';$('resultView').classList.add('show');const total=quizQuestions.length;const pct=Math.round(score/total*100);
+ $('finalScore').textContent=`${score} / ${total}`;$('finalPercent').textContent=`${pct}% correct`;
+ $('resultMessage').textContent=pct>=90?'Excellent! You know these expressions very well.':pct>=70?'Good work. Keep reviewing the definitions that are close in meaning.':'Keep practicing. Review the meanings you missed and try another round.';
+ if(missed.length){
+   $('review').innerHTML=`<h3>Expressions to review (${missed.length})</h3>`+missed.map(item=>`<div class="review-item"><strong>${escapeHTML(item.t)}</strong>${escapeHTML(item.meaning)}</div>`).join('');
+   $('retryMissedBtn').style.display='inline-block';
+ }else{$('review').innerHTML='<h3>Perfect score! You matched every expression correctly.</h3>';$('retryMissedBtn').style.display='none';}
+}
+$('nextBtn').addEventListener('click',nextQuestion);
+$('retryBtn').addEventListener('click',()=>startQuiz(questions));
+$('retryMissedBtn').addEventListener('click',()=>startQuiz(missed));
+$('questionCount').addEventListener('change',()=>startQuiz(questions));
+startQuiz(questions);
+</script>
+</body>
+</html>
